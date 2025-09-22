@@ -1,0 +1,5 @@
+{
+  "name": "Extrator de Relatório Diário",
+  "description": "Uma aplicação para extrair dados de relatórios diários de monitoramento a partir de imagens de documentos.",
+  "requestFramePermissions": []
+}
